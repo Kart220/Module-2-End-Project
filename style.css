@@ -1,0 +1,45 @@
+body {
+background: linear-gradient(135deg, #2e7f31 0%, #717cad 100%);
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.form-card {
+max-width: 500px;
+background: #fff;
+}
+.form-label {
+    color: rgb(106, 90, 205);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 15px;
+}
+
+
+.text-gradient {
+background: linear-gradient(45deg, #9ba417, #85bd15);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+
+.btn-gradient {
+background: linear-gradient(90deg, #b70e93, #eaf210);
+color: #fff;
+font-weight: bold;
+border-radius: 25px;
+transition: all 0.3s ease;
+}
+.form-check-label {
+    color: rgb(106, 90, 205);
+    font-size: 15px;
+}
+
+.btn-gradient:hover {
+opacity: 0.9;
+transform: scale(1.02);
+}
+
+input.form-control:focus {
+border-color: #6610f2;
+box-shadow: 0 0 8px rgba(102, 16, 242, 0.3);
+}
